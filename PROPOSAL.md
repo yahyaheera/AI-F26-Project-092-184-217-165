@@ -17,25 +17,36 @@
 
 ## Agent Design
 
-**What it perceives (input):** [Where does it get information? A website, files, an API, the user?]
+### Perceive
+- Reads `syllabus.csv` containing course names, topic titles, difficulty weights (1–5), exam dates, and past quiz scores (0–100%).
+- Reads `session_log.csv` containing daily available study hours and historical completed or missed study sessions.
 
-**How it decides:** [Rules, calculations, a model, a search? Be specific.]
+### Decide
+- Evaluates whether any previously scheduled study sessions were marked as missed and redistributes the backlog into remaining study days.
+- Computes a composite priority score for each topic using **deadline urgency** (days remaining until the exam), **mastery gap** ($100 - \text{quiz score}$), and **spaced-repetition decay** (days elapsed since the last review).
+- Classifies topics scoring below 60% mastery for high-priority active recall and flashcard generation, while assigning standard spaced review slots to higher-scoring topics.
 
-**What it does (output / action):** [What does it produce or change?]
+### Act
+- Generates a prioritized, day-by-day revision schedule saved to `study_plan.md`.
+- Updates `session_log.csv` with newly assigned study blocks and exports targeted self-test questions for weak topics to `flashcards.md`.
 
-### Diagram
-
-<!-- Replace this starter with your own flowchart (steps and decisions). One clear flowchart is enough. -->
+### Agent Workflow Diagram
 
 ```mermaid
 flowchart TD
-    A["User starts the agent"] --> B["Perceive: fetch data from website / API / files"]
-    B --> C{"Decide: condition or rule?"}
-    C -- "Yes" --> D["Act: take action A"]
-    C -- "No" --> E["Act: take action B"]
-    D --> F["Show / save result"]
+    A[Start: Load syllabus.csv & session_log.csv] --> B[Perceive: Parse exam dates, quiz scores & missed hours]
+    B --> C{Any missed sessions logged?}
+    C -- Yes --> D[Recompute available capacity & carry over backlog]
+    C -- No --> E[Use standard daily study hours]
+    D --> F[Decide: Calculate Urgency, Mastery Gap & Decay Score]
     E --> F
-```
+    F --> G[Rank topics & allocate daily time blocks]
+    G --> H{Topic mastery score < 60%?}
+    H -- Yes --> I[Flag for Active Recall & generate flashcards]
+    H -- No --> J[Schedule standard spaced review block]
+    I --> K[Act: Write study_plan.md, flashcards.md & update logs]
+    J --> K
+    K --> L[End]
 
 ## Tools and Libraries
 
