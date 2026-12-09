@@ -1,19 +1,19 @@
-# Project Title
-
-<!-- Copy this whole file into PROPOSAL.md in your repository. Replace every [square bracket]
-     with your own text, then delete all of these comments. -->
+# Autonomous Study & Exam Revision Scheduler
 
 ## Team
 
-| Name        | Roll Number        | GitHub                        |
-| ----------- | ------------------ | ----------------------------- |
-| [Full name] | [Full roll number] | [https://github.com/username] |
+| Name | Roll Number | GitHub |
+| :--- | :--- | :--- |
+| Muhammad Yahya | 24014119-092 | https://github.com/yahyaheera |
+| Mantasha Rauf | 24014119-165 | https://github.com/manshay-21 |
+| Hurr Abbas | 24014119-184 | https://github.com/hurrabbas0300-cmd |
+| Areeba | 24014119-217 | https://github.com/username-217 |
 
 ## Idea
 
-**One sentence:** [What does your agent do?]
+**One sentence:** An offline intelligent agent that reads a student's course syllabus, exam dates, and past quiz scores to calculate memory decay and dynamically build a prioritized daily revision plan.
 
-**Who uses it and why:** [Who has this problem, and what is painful about it today? Two or three sentences.]
+**Who uses it and why:** University students preparing for multiple overlapping exams often waste study hours reviewing easy topics they already know while neglecting weak topics with approaching deadlines. Manually re-planning a schedule every time a study session is missed is tedious and error-prone. This agent solves that by automatically recalculating topic urgency and reassigning study blocks whenever progress changes.
 
 ## Agent Design
 
