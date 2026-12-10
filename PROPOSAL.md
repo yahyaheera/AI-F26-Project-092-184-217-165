@@ -7,7 +7,8 @@
 | Muhammad Yahya | 24014119-092 | https://github.com/yahyaheera |
 | Mantasha Rauf | 24014119-165 | https://github.com/manshay-21 |
 | Hurr Abbas | 24014119-184 | https://github.com/hurrabbas0300-cmd |
-| Areeba | 24014119-217 | https://github.com/username-217 |
+| Areeba | 24014119-217 | https://github.com/areebanaeem217 |
+| Ryaan Mirza | 24014119-123 | https://github.com/ryaanmirza115-hash |
 
 ## Idea
 
