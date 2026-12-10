@@ -48,37 +48,22 @@ flowchart TD
     J --> K
     K --> L[End]
 
-## Tools and Libraries
+## Tools
 
-| Need              | What we will use                        |
-| ----------------- | --------------------------------------- |
-| [Getting data]    | [e.g. requests, BeautifulSoup]          |
-| [Processing]      | [e.g. Pandas, NumPy]                    |
-| [Decision making] | [e.g. rules, a local model, OpenRouter] |
-| [Output]          | [e.g. terminal, a file, Pygame window]  |
-
-**How to run it:** [The exact commands someone would type after cloning, for example `pip install -r requirements.txt` then `python main.py`.]
-
-## Constraints Check
-
-- [ ] Runs from a Python script on a local computer
-- [ ] Does not use n8n, Zapier, GitHub Actions or a hosting service
-- [ ] Setup steps will be in the README and `requirements.txt` is included
-- [ ] No API keys are committed (`.env` is in `.gitignore`, `.env.example` is included)
-- [ ] Can be shown working in about five minutes
+- **Language:** Python 3.10+
+- **Libraries:** `pandas` (CSV ingestion, schedule tables, and log updates), `numpy` (priority score calculation and memory-decay math), and Python standard libraries (`datetime`, `csv`, `argparse`, `os`).
+- **Environment:** Runs 100% locally on any desktop via a terminal CLI with zero external API keys or paid hosting required.
 
 ## Plan
 
-| Milestone | Goal                                              | Owner    |
-| --------- | ------------------------------------------------- | -------- |
-| 1         | [Smallest version that runs end to end]           | [Name]   |
-| 2         | [Main feature]                                    | [Name]   |
-| 3         | [Second feature or polish]                        | [Name]   |
-| 4         | [README, testing on a fresh clone, demo practice] | Everyone |
+| Dates | Milestone | Owner(s) |
+| :--- | :--- | :--- |
+| Dec 9 – Dec 12 | Define `syllabus.csv` & `session_log.csv` schemas and build the data perception/validation module | `092`, `165` |
+| Dec 13 – Dec 17 | Implement the urgency, mastery-gap, and spaced-repetition decay scoring engine | `184`, `217` |
+| Dec 18 – Dec 21 | Build the Markdown output generator (`study_plan.md`, `flashcards.md`) and interactive CLI menu | `092`, `184`, `123` |
+| Dec 22 – Dec 23 | Test on a fresh clone using `requirements.txt`, add sample datasets, and finalize `README.md` | All Members |
 
 ## Risks
 
-| What could go wrong                     | What we will do about it                      |
-| --------------------------------------- | --------------------------------------------- |
-| [e.g. the website changes or blocks us] | [e.g. save sample pages locally to demo from] |
-| [e.g. we run out of time]               | [e.g. we will cut feature X first]            |
+- **Over-scheduling single days:** If multiple exams fall on the same week, the agent could overload a single day's study hours. *Mitigation:* Enforce a strict daily hour cap in the scheduler and spill overflow topics into earlier buffer days.
+- **Malformed user CSV inputs:** Missing dates or invalid quiz scores could crash the parser. *Mitigation:* Validate input columns and date formats during the Perceive step with clear error messages.
