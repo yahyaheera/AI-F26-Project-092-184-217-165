@@ -66,4 +66,4 @@ flowchart TD
 ## Risks
 
 - **Over-scheduling single days:** If multiple exams fall on the same week, the agent could overload a single day's study hours. *Mitigation:* Enforce a strict daily hour cap in the scheduler and spill overflow topics into earlier buffer days.
-- **Malformed user CSV inputs:** Missing dates or invalid quiz scores could crash the parser. *Mitigation:* Validate input columns and date formats during the Perceive step with clear error messages.
+- **Malformed user CSV inputs:** Missing date or invalid quiz scores could crash the parser. *Mitigation:* Validate input columns and date formats during the Perceive step with clear error messages.
