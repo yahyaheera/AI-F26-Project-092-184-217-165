@@ -1,0 +1,17 @@
+course,topic,difficulty,exam_date,quiz_score,last_reviewed,estimated_hours
+CS-301 Artificial Intelligence,Minimax & Alpha-Beta Pruning,4,2026-12-22,45,2026-12-08,2.0
+CS-301 Artificial Intelligence,ID3 Decision Trees & Entropy,3,2026-12-22,55,2026-12-10,1.5
+CS-301 Artificial Intelligence,Forward Chaining Expert Systems,3,2026-12-22,78,2026-12-14,1.0
+CS-210 Operating Systems,Disk Scheduling & TRIM,4,2026-12-24,40,2026-12-07,2.0
+CS-210 Operating Systems,POSIX Pipes & Fork IPC,5,2026-12-24,52,2026-12-09,2.0
+CS-210 Operating Systems,Round Robin CPU Scheduling,3,2026-12-24,82,2026-12-13,1.0
+CS-312 Computer Networks,IPv4 Subnetting & CIDR,4,2026-12-26,48,2026-12-06,2.0
+CS-312 Computer Networks,TCP Congestion Control,4,2026-12-26,65,2026-12-11,1.5
+MATH-205 Multivariable Calculus,Partial Derivatives & Gradients,3,2026-12-28,72,2026-12-12,1.5
+MATH-205 Multivariable Calculus,Double & Triple Integrals,4,2026-12-28,58,2026-12-10,2.0
+CS-320 Automata Theory,Moore to Mealy Machine Conversion,4,2026-12-29,54,2026-12-08,2.0
+CS-320 Automata Theory,"DFA, NFA & Regular Expressions",3,2026-12-29,76,2026-12-12,1.5
+CS-330 Visual Programming (C#),ADO.NET SQL Server & MDI Forms,4,2026-12-30,84,2026-12-14,1.5
+ENG-201 Expository Writing,Argumentative Essay & Synthesis Structure,2,2026-12-31,80,2026-12-13,1.0
+PST-101 Pakistan Studies,Constitutional History & Governance,2,2027-01-02,74,2026-12-11,1.0
+MKT-101 Introduction to Marketing,"Segmentation, Targeting & Positioning (STP)",2,2027-01-03,85,2026-12-14,1.0

@@ -1,0 +1,20 @@
+date,course,topic,planned_hours,status
+2026-12-15,CS-301 Artificial Intelligence,Forward Chaining Expert Systems,1.0,completed
+2026-12-16,CS-210 Operating Systems,Disk Scheduling & TRIM,1.5,missed
+2026-12-16,CS-301 Artificial Intelligence,Minimax & Alpha-Beta Pruning,1.5,missed
+2026-12-17,CS-301 Artificial Intelligence,Minimax & Alpha-Beta Pruning,2.0,planned
+2026-12-17,CS-210 Operating Systems,Disk Scheduling & TRIM,1.0,planned
+2026-12-18,CS-210 Operating Systems,Disk Scheduling & TRIM,1.0,planned
+2026-12-18,CS-210 Operating Systems,POSIX Pipes & Fork IPC,2.0,planned
+2026-12-19,CS-312 Computer Networks,IPv4 Subnetting & CIDR,2.0,planned
+2026-12-19,CS-301 Artificial Intelligence,ID3 Decision Trees & Entropy,1.0,planned
+2026-12-20,CS-301 Artificial Intelligence,ID3 Decision Trees & Entropy,0.5,planned
+2026-12-20,CS-320 Automata Theory,Moore to Mealy Machine Conversion,2.0,planned
+2026-12-20,MATH-205 Multivariable Calculus,Double & Triple Integrals,0.5,planned
+2026-12-21,MATH-205 Multivariable Calculus,Double & Triple Integrals,1.5,planned
+2026-12-21,CS-312 Computer Networks,TCP Congestion Control,1.5,planned
+2026-12-22,MATH-205 Multivariable Calculus,Partial Derivatives & Gradients,1.5,planned
+2026-12-22,CS-320 Automata Theory,"DFA, NFA & Regular Expressions",1.5,planned
+2026-12-23,CS-210 Operating Systems,Round Robin CPU Scheduling,1.0,planned
+2026-12-23,PST-101 Pakistan Studies,Constitutional History & Governance,1.0,planned
+2026-12-23,CS-330 Visual Programming (C#),ADO.NET SQL Server & MDI Forms,1.0,planned
